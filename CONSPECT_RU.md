@@ -42,7 +42,7 @@
 
 **https://github.com/tempersant/agent-memory**
 
-Локально: `~/Documents/Projects/agent-memory` (бывш. `agent-bridge-template`)
+Локально: `~/Documents/Projects/Свои/agent-memory` (бывш. `agent-bridge-template`)
 
 ### Структура
 
